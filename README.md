@@ -40,4 +40,6 @@ python scripts/pilot/inspect_cdf_schemas.py
 
 ## Workflow & Tracking
 
-This investigation is organized with the [Wayfinder](.agents/skills/wayfinder/SKILL.md) cartography workflow tracked natively in **GitHub Issues** (`wayfinder:map`, sub-issues, and native blocking dependencies) on this repository.
+This investigation is organized with the [Wayfinder](.agents/skills/wayfinder/SKILL.md) cartography workflow tracked natively in **GitHub Issues** (`wayfinder:map`, sub-issues, and native blocking dependencies):
+
+- **Shared Wayfinder Map**: [Solar Coronal Heating Mechanism Investigation](https://github.com/WenxuanLi492/solar-coronal-heating/issues/1)
