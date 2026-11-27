@@ -1,0 +1,48 @@
+# Private local environment configs & scratch archives (never commit)
+.local/
+.scratch/
+
+# OS & editor junk
+.DS_Store
+**/.DS_Store
+._*
+.vscode/
+.idea/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+envs/
+
+# Scientific datasets, bulk archives & heavy compute artifacts (must live on HPC $CORONAL_ROOT)
+data/
+cache/
+runs/
+logs/
+*.fits
+*.fits.gz
+*.fit
+*.fts
+*.cdf
+*.h5
+*.hdf
+*.hdf5
+*.nc
+*.nc4
+*.asdf
+*.sav
+*.npz
+*.npy
+*.parquet
+*.feather
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.part
