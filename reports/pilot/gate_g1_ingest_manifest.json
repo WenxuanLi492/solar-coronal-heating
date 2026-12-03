@@ -1,0 +1,169 @@
+{
+  "timestamp_utc": "2026-11-27T22:43:32Z",
+  "total_data_dir_bytes": 16972299622,
+  "total_data_dir_gb_decimal": 16.9723,
+  "total_data_dir_gib": 15.8067,
+  "hard_cap_gb_decimal": 20.0,
+  "total_files": 188,
+  "failed_files": 0,
+  "file_completeness_ratio": 1.0,
+  "gate_g1_pass": true,
+  "by_dataset": {
+    "W1_PSP_E11::PSP_FLD_L2_MAG_RTN": {
+      "planned_files": 20,
+      "ok_files": 20,
+      "bytes": 2496582264
+    },
+    "W1_PSP_E11::PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 46063331
+    },
+    "W1_PSP_E11::PSP_SWP_SPI_SF00_L3_MOM": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 115012389
+    },
+    "W1_PSP_E11::PSP_SWP_SPI_SF0A_L3_MOM": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 115012846
+    },
+    "W1_PSP_E11::PSP_SWP_SPC_L3I": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 35006104
+    },
+    "W1_PSP_E11::PSP_SWP_SPE_SF0_L3_PAD": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 129637579
+    },
+    "W1_PSP_E11::PSP_ISOIS-EPILO_L2-PE": {
+      "planned_files": 5,
+      "ok_files": 5,
+      "bytes": 131838764
+    },
+    "W1_PSP_E11::PSP_FLD_L3_RFS_LFR_QTN": {
+      "planned_files": 1,
+      "ok_files": 1,
+      "bytes": 2130706
+    },
+    "W1_SOLO_E11::SOLO_L2_MAG-RTN-NORMAL": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 91574994
+    },
+    "W1_SOLO_E11::SOLO_L2_MAG-RTN-BURST": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 1056409722
+    },
+    "W1_SOLO_E11::SOLO_L2_SWA-PAS-GRND-MOM": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 15697273
+    },
+    "W1_SOLO_E11::SOLO_L2_SWA-PAS-VDF": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 486001226
+    },
+    "W1_SOLO_E11::SOLO_L2_SWA-EAS-PAD-PSD": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 90363651
+    },
+    "W1_PSP_E11_VDF48H::PSP_SWP_SPI_SF00_L2_8DX32EX8A": {
+      "planned_files": 3,
+      "ok_files": 3,
+      "bytes": 5237592958
+    },
+    "W1_SOLO_E11::SOLO_L3_SWA-HIS-COMP-10MIN": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 1350232
+    },
+    "W2_PSP_E10::PSP_FLD_L2_MAG_RTN": {
+      "planned_files": 24,
+      "ok_files": 24,
+      "bytes": 3283773392
+    },
+    "W2_PSP_E10::PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 55297409
+    },
+    "W2_PSP_E10::PSP_SWP_SPI_SF00_L3_MOM": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 106395049
+    },
+    "W2_PSP_E10::PSP_SWP_SPI_SF0A_L3_MOM": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 106395083
+    },
+    "W2_PSP_E10::PSP_SWP_SPC_L3I": {
+      "planned_files": 3,
+      "ok_files": 3,
+      "bytes": 590191
+    },
+    "W2_PSP_E10::PSP_SWP_SPE_SF0_L3_PAD": {
+      "planned_files": 7,
+      "ok_files": 7,
+      "bytes": 310458076
+    },
+    "W2_PSP_E10::PSP_ISOIS-EPILO_L2-PE": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 155580881
+    },
+    "W2_PSP_E10::PSP_FLD_L3_RFS_LFR_QTN": {
+      "planned_files": 1,
+      "ok_files": 1,
+      "bytes": 3857631
+    },
+    "W2_PSP_E10::SPDF_SQTN_RFS_V1V2": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 2118750
+    },
+    "W2_PSP_E10_VDF48H::PSP_SWP_SPI_SF00_L2_8DX32EX8A": {
+      "planned_files": 2,
+      "ok_files": 2,
+      "bytes": 2701352148
+    },
+    "CONTEXT_PFSS_EUV::hmi.synoptic_mr_polfil_720s": {
+      "planned_files": 2,
+      "ok_files": 2,
+      "bytes": 8735040
+    },
+    "CONTEXT_PFSS_EUV::hmi.Synoptic_Mr_720s": {
+      "planned_files": 2,
+      "ok_files": 2,
+      "bytes": 41477760
+    },
+    "CONTEXT_PFSS_EUV::GONG_CR2251_E10": {
+      "planned_files": 2,
+      "ok_files": 2,
+      "bytes": 485926
+    },
+    "CONTEXT_PFSS_EUV::GONG_CR2254_E11": {
+      "planned_files": 2,
+      "ok_files": 2,
+      "bytes": 485847
+    },
+    "CONTEXT_PFSS_EUV::AIA_193_CONTEXT": {
+      "planned_files": 11,
+      "ok_files": 11,
+      "bytes": 126443520
+    },
+    "CONTEXT_PFSS_EUV::SOLO_EUI_FSI174_CONTEXT": {
+      "planned_files": 6,
+      "ok_files": 6,
+      "bytes": 18578880
+    }
+  },
+  "failed_details": []
+}

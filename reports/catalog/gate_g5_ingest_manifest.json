@@ -1,0 +1,1206 @@
+{
+  "timestamp_utc": "2026-11-29T00:16:16Z",
+  "walltime_seconds": 43.76,
+  "total_data_dir_bytes": 117421239071,
+  "total_data_dir_gb_decimal": 117.4212,
+  "total_data_dir_gib": 109.3571,
+  "hard_cap_gb_decimal": 120.0,
+  "total_catalog_files": 2228,
+  "failed_cdf_files": 1,
+  "failed_synoptic_files": 0,
+  "file_completeness_ratio": 0.9996,
+  "ingest_storage_gate_pass": true,
+  "soar_swa_his_probe": [
+    {
+      "encounter": "E10",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E11",
+      "soar_swa_his_files": 10
+    },
+    {
+      "encounter": "E12",
+      "soar_swa_his_files": 8
+    },
+    {
+      "encounter": "E13",
+      "soar_swa_his_files": 9
+    },
+    {
+      "encounter": "E14",
+      "soar_swa_his_files": 7
+    },
+    {
+      "encounter": "E15",
+      "soar_swa_his_files": 4
+    },
+    {
+      "encounter": "E16",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E17",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E18",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E19",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E20",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E21",
+      "soar_swa_his_files": 0
+    },
+    {
+      "encounter": "E22",
+      "soar_swa_his_files": 0
+    }
+  ],
+  "encounters": [
+    {
+      "encounter": "E10",
+      "encounter_number": 10,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2021-11-21T08:29:00Z",
+      "r_min_rsun": 13.278,
+      "r_max_window_rsun": 77.77,
+      "carrington_rotation": 2251,
+      "psp_window_4d_9d": [
+        "2021-11-17T08:29:00Z",
+        "2021-11-30T08:29:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2021-11-18T08:29:00Z",
+        "2021-11-28T08:29:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2021-11-20T00:05:00Z",
+        "2021-11-21T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2021-11-19T08:29:00Z",
+        "2021-11-29T08:29:00Z"
+      ],
+      "solo_r_median_rsun": 208.8,
+      "orbital_min_dlat_deg": 0.014,
+      "orbital_min_dlon_ss_deg": 0.139,
+      "orbital_shared_lon_span_est_deg": 28.07,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2021-11-20T19:17:00Z",
+        "2021-11-30T08:29:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2021-11-20T00:05:00Z",
+        "2021-11-21T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E11",
+      "encounter_number": 11,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2022-02-25T15:39:00Z",
+      "r_min_rsun": 13.278,
+      "r_max_window_rsun": 77.77,
+      "carrington_rotation": 2254,
+      "psp_window_4d_9d": [
+        "2022-02-21T15:39:00Z",
+        "2022-03-06T15:39:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2022-02-22T15:39:00Z",
+        "2022-03-04T15:39:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2022-02-25T00:05:00Z",
+        "2022-02-26T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2022-02-23T15:39:00Z",
+        "2022-03-05T15:39:00Z"
+      ],
+      "solo_r_median_rsun": 124.86,
+      "orbital_min_dlat_deg": 0.003,
+      "orbital_min_dlon_ss_deg": 0.065,
+      "orbital_shared_lon_span_est_deg": 109.68,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2022-02-25T02:27:00Z",
+        "2022-03-06T15:39:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2022-02-25T00:05:00Z",
+        "2022-02-26T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E12",
+      "encounter_number": 12,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2022-06-01T22:49:00Z",
+      "r_min_rsun": 13.279,
+      "r_max_window_rsun": 77.75,
+      "carrington_rotation": 2258,
+      "psp_window_4d_9d": [
+        "2022-05-28T22:49:00Z",
+        "2022-06-10T22:49:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2022-05-29T22:49:00Z",
+        "2022-06-08T22:49:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2022-06-01T00:05:00Z",
+        "2022-06-02T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2022-05-30T22:49:00Z",
+        "2022-06-09T22:49:00Z"
+      ],
+      "solo_r_median_rsun": 204.26,
+      "orbital_min_dlat_deg": 0.028,
+      "orbital_min_dlon_ss_deg": 0.009,
+      "orbital_shared_lon_span_est_deg": 21.75,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2022-06-01T09:37:00Z",
+        "2022-06-10T22:49:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2022-06-01T00:05:00Z",
+        "2022-06-01T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E13",
+      "encounter_number": 13,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2022-09-06T05:59:00Z",
+      "r_min_rsun": 13.279,
+      "r_max_window_rsun": 77.74,
+      "carrington_rotation": 2261,
+      "psp_window_4d_9d": [
+        "2022-09-02T05:59:00Z",
+        "2022-09-15T05:59:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2022-09-03T05:59:00Z",
+        "2022-09-13T05:59:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2022-09-05T00:05:00Z",
+        "2022-09-06T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2022-09-04T05:59:00Z",
+        "2022-09-14T05:59:00Z"
+      ],
+      "solo_r_median_rsun": 143.13,
+      "orbital_min_dlat_deg": 0.092,
+      "orbital_min_dlon_ss_deg": 0.001,
+      "orbital_shared_lon_span_est_deg": 101.13,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2022-09-05T16:47:00Z",
+        "2022-09-15T05:59:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2022-09-06T00:05:00Z",
+        "2022-09-06T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E14",
+      "encounter_number": 14,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2022-12-11T13:19:00Z",
+      "r_min_rsun": 13.28,
+      "r_max_window_rsun": 77.76,
+      "carrington_rotation": 2265,
+      "psp_window_4d_9d": [
+        "2022-12-07T13:19:00Z",
+        "2022-12-20T13:19:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2022-12-08T13:19:00Z",
+        "2022-12-18T13:19:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2022-12-11T00:05:00Z",
+        "2022-12-12T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2022-12-09T13:19:00Z",
+        "2022-12-19T13:19:00Z"
+      ],
+      "solo_r_median_rsun": 191.34,
+      "orbital_min_dlat_deg": 2.445,
+      "orbital_min_dlon_ss_deg": 0.05,
+      "orbital_shared_lon_span_est_deg": 9.51,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2022-12-11T00:07:00Z",
+        "2022-12-20T13:19:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2022-12-11T00:05:00Z",
+        "2022-12-11T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E15",
+      "encounter_number": 15,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2023-03-17T20:29:00Z",
+      "r_min_rsun": 13.281,
+      "r_max_window_rsun": 77.75,
+      "carrington_rotation": 2268,
+      "psp_window_4d_9d": [
+        "2023-03-13T20:29:00Z",
+        "2023-03-26T20:29:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2023-03-14T20:29:00Z",
+        "2023-03-24T20:29:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2023-03-17T00:05:00Z",
+        "2023-03-18T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2023-03-15T20:29:00Z",
+        "2023-03-25T20:29:00Z"
+      ],
+      "solo_r_median_rsun": 109.75,
+      "orbital_min_dlat_deg": 2.224,
+      "orbital_min_dlon_ss_deg": 0.288,
+      "orbital_shared_lon_span_est_deg": 58.46,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2023-03-17T07:17:00Z",
+        "2023-03-26T20:29:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2023-03-17T00:05:00Z",
+        "2023-03-17T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E16",
+      "encounter_number": 16,
+      "orbital_epoch": "Epoch_I_13.3Rsun",
+      "perihelion_utc": "2023-06-22T03:49:00Z",
+      "r_min_rsun": 13.282,
+      "r_max_window_rsun": 77.76,
+      "carrington_rotation": 2272,
+      "psp_window_4d_9d": [
+        "2023-06-18T03:49:00Z",
+        "2023-07-01T03:49:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2023-06-19T03:49:00Z",
+        "2023-06-29T03:49:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2023-06-21T00:05:00Z",
+        "2023-06-22T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2023-06-20T03:49:00Z",
+        "2023-06-30T03:49:00Z"
+      ],
+      "solo_r_median_rsun": 201.37,
+      "orbital_min_dlat_deg": 1.295,
+      "orbital_min_dlon_ss_deg": 0.024,
+      "orbital_shared_lon_span_est_deg": 10.11,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2023-06-21T14:37:00Z",
+        "2023-07-01T03:49:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2023-06-22T00:05:00Z",
+        "2023-06-22T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E17",
+      "encounter_number": 17,
+      "orbital_epoch": "Epoch_II_11.45Rsun",
+      "perihelion_utc": "2023-09-27T23:30:00Z",
+      "r_min_rsun": 11.436,
+      "r_max_window_rsun": 78.85,
+      "carrington_rotation": 2275,
+      "psp_window_4d_9d": [
+        "2023-09-23T23:30:00Z",
+        "2023-10-06T23:30:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2023-09-24T23:30:00Z",
+        "2023-10-04T23:30:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2023-09-27T00:05:00Z",
+        "2023-09-28T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2023-09-25T23:30:00Z",
+        "2023-10-05T23:30:00Z"
+      ],
+      "solo_r_median_rsun": 70.12,
+      "orbital_min_dlat_deg": 0.381,
+      "orbital_min_dlon_ss_deg": 0.283,
+      "orbital_shared_lon_span_est_deg": 29.4,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2023-09-27T10:18:00Z",
+        "2023-10-06T23:30:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2023-09-27T00:05:00Z",
+        "2023-09-27T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E18",
+      "encounter_number": 18,
+      "orbital_epoch": "Epoch_II_11.45Rsun",
+      "perihelion_utc": "2023-12-29T00:59:00Z",
+      "r_min_rsun": 11.436,
+      "r_max_window_rsun": 78.86,
+      "carrington_rotation": 2279,
+      "psp_window_4d_9d": [
+        "2023-12-25T00:59:00Z",
+        "2024-01-07T00:59:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2023-12-26T00:59:00Z",
+        "2024-01-05T00:59:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2023-12-28T00:05:00Z",
+        "2023-12-29T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2023-12-27T00:59:00Z",
+        "2024-01-06T00:59:00Z"
+      ],
+      "solo_r_median_rsun": 204.85,
+      "orbital_min_dlat_deg": 0.196,
+      "orbital_min_dlon_ss_deg": 0.046,
+      "orbital_shared_lon_span_est_deg": 12.47,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2023-12-28T11:47:00Z",
+        "2024-01-07T00:59:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2023-12-29T00:05:00Z",
+        "2023-12-29T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E19",
+      "encounter_number": 19,
+      "orbital_epoch": "Epoch_II_11.45Rsun",
+      "perihelion_utc": "2024-03-30T02:19:00Z",
+      "r_min_rsun": 11.436,
+      "r_max_window_rsun": 78.84,
+      "carrington_rotation": 2282,
+      "psp_window_4d_9d": [
+        "2024-03-26T02:19:00Z",
+        "2024-04-08T02:19:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2024-03-27T02:19:00Z",
+        "2024-04-06T02:19:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2024-03-29T00:05:00Z",
+        "2024-03-30T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2024-03-28T02:19:00Z",
+        "2024-04-07T02:19:00Z"
+      ],
+      "solo_r_median_rsun": 64.13,
+      "orbital_min_dlat_deg": 0.039,
+      "orbital_min_dlon_ss_deg": 0.023,
+      "orbital_shared_lon_span_est_deg": 37.24,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2024-03-29T13:07:00Z",
+        "2024-04-08T02:19:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2024-03-30T00:05:00Z",
+        "2024-03-30T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E20",
+      "encounter_number": 20,
+      "orbital_epoch": "Epoch_II_11.45Rsun",
+      "perihelion_utc": "2024-06-30T03:49:00Z",
+      "r_min_rsun": 11.436,
+      "r_max_window_rsun": 78.85,
+      "carrington_rotation": 2286,
+      "psp_window_4d_9d": [
+        "2024-06-26T03:49:00Z",
+        "2024-07-09T03:49:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2024-06-27T03:49:00Z",
+        "2024-07-07T03:49:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2024-06-29T00:05:00Z",
+        "2024-06-30T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2024-06-28T03:49:00Z",
+        "2024-07-08T03:49:00Z"
+      ],
+      "solo_r_median_rsun": 205.05,
+      "orbital_min_dlat_deg": 0.013,
+      "orbital_min_dlon_ss_deg": 0.034,
+      "orbital_shared_lon_span_est_deg": 15.75,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2024-06-29T14:37:00Z",
+        "2024-07-09T03:49:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2024-06-30T00:05:00Z",
+        "2024-06-30T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E21",
+      "encounter_number": 21,
+      "orbital_epoch": "Epoch_II_11.45Rsun",
+      "perihelion_utc": "2024-09-30T05:10:00Z",
+      "r_min_rsun": 11.436,
+      "r_max_window_rsun": 78.83,
+      "carrington_rotation": 2289,
+      "psp_window_4d_9d": [
+        "2024-09-26T05:10:00Z",
+        "2024-10-09T05:10:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2024-09-27T05:10:00Z",
+        "2024-10-07T05:10:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2024-09-29T00:05:00Z",
+        "2024-09-30T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2024-09-28T05:10:00Z",
+        "2024-10-08T05:10:00Z"
+      ],
+      "solo_r_median_rsun": 64.13,
+      "orbital_min_dlat_deg": 1.414,
+      "orbital_min_dlon_ss_deg": 0.976,
+      "orbital_shared_lon_span_est_deg": 18.96,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2024-09-29T15:58:00Z",
+        "2024-10-09T05:10:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2024-09-30T00:05:00Z",
+        "2024-09-30T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E22",
+      "encounter_number": 22,
+      "orbital_epoch": "Epoch_III_9.87Rsun",
+      "perihelion_utc": "2024-12-24T11:39:00Z",
+      "r_min_rsun": 9.864,
+      "r_max_window_rsun": 79.8,
+      "carrington_rotation": 2292,
+      "psp_window_4d_9d": [
+        "2024-12-20T11:39:00Z",
+        "2025-01-02T11:39:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2024-12-21T11:39:00Z",
+        "2024-12-31T11:39:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2024-12-23T00:05:00Z",
+        "2024-12-24T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2024-12-22T11:39:00Z",
+        "2025-01-01T11:39:00Z"
+      ],
+      "solo_r_median_rsun": 205.06,
+      "orbital_min_dlat_deg": 0.019,
+      "orbital_min_dlon_ss_deg": 0.016,
+      "orbital_shared_lon_span_est_deg": 19.53,
+      "solo_alignment_candidate": true,
+      "psp_mag_full_window": [
+        "2024-12-23T22:27:00Z",
+        "2025-01-02T11:39:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2024-12-24T00:05:00Z",
+        "2024-12-24T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E23",
+      "encounter_number": 23,
+      "orbital_epoch": "Epoch_III_9.87Rsun",
+      "perihelion_utc": "2025-03-22T22:29:00Z",
+      "r_min_rsun": 9.864,
+      "r_max_window_rsun": 79.82,
+      "carrington_rotation": 2295,
+      "psp_window_4d_9d": [
+        "2025-03-18T22:29:00Z",
+        "2025-03-31T22:29:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2025-03-19T22:29:00Z",
+        "2025-03-29T22:29:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2025-03-22T00:05:00Z",
+        "2025-03-23T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2025-03-20T22:29:00Z",
+        "2025-03-30T22:29:00Z"
+      ],
+      "solo_r_median_rsun": 68.79,
+      "orbital_min_dlat_deg": 5.696,
+      "orbital_min_dlon_ss_deg": 0.611,
+      "orbital_shared_lon_span_est_deg": 0.0,
+      "solo_alignment_candidate": false,
+      "psp_mag_full_window": [
+        "2025-03-22T09:17:00Z",
+        "2025-03-31T22:29:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2025-03-22T00:05:00Z",
+        "2025-03-22T23:55:00Z"
+      ]
+    },
+    {
+      "encounter": "E24",
+      "encounter_number": 24,
+      "orbital_epoch": "Epoch_III_9.87Rsun",
+      "perihelion_utc": "2025-06-19T09:09:00Z",
+      "r_min_rsun": 9.864,
+      "r_max_window_rsun": 79.73,
+      "carrington_rotation": 2298,
+      "psp_window_4d_9d": [
+        "2025-06-15T09:09:00Z",
+        "2025-06-28T09:09:00Z"
+      ],
+      "psp_mag_full_3d_7d": [
+        "2025-06-16T09:09:00Z",
+        "2025-06-26T09:09:00Z"
+      ],
+      "psp_vdf_48h_window": [
+        "2025-06-18T00:05:00Z",
+        "2025-06-19T23:55:00Z"
+      ],
+      "solo_lagged_2d_8d": [
+        "2025-06-17T09:09:00Z",
+        "2025-06-27T09:09:00Z"
+      ],
+      "solo_r_median_rsun": 193.42,
+      "orbital_min_dlat_deg": 4.78,
+      "orbital_min_dlon_ss_deg": 0.449,
+      "orbital_shared_lon_span_est_deg": 0.0,
+      "solo_alignment_candidate": false,
+      "psp_mag_full_window": [
+        "2025-06-18T19:57:00Z",
+        "2025-06-28T09:09:00Z"
+      ],
+      "psp_vdf_active_window": [
+        "2025-06-19T00:05:00Z",
+        "2025-06-19T23:55:00Z"
+      ]
+    }
+  ],
+  "by_encounter": {
+    "E10": {
+      "planned": 151,
+      "ok": 151,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 7519177670,
+      "new_bytes": 340252455,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 4,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 1,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 2,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 12
+      }
+    },
+    "E11": {
+      "planned": 160,
+      "ok": 160,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 7873566620,
+      "new_bytes": 494004113,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 38,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 14,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 2,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 2,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SOLO_L3_SWA-HIS-COMP-10MIN": 11
+      }
+    },
+    "E12": {
+      "planned": 164,
+      "ok": 164,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 8041055366,
+      "new_bytes": 720186074,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 2,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 9,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 8,
+        "SOLO_L3_SWA-HIS-COMP-10MIN": 8,
+        "SPDF_SQTN_RFS_V1V2": 14
+      }
+    },
+    "E13": {
+      "planned": 164,
+      "ok": 164,
+      "symlinked": 0,
+      "downloaded": 15,
+      "logical_bytes": 7371468723,
+      "new_bytes": 169655499,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 38,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 1,
+        "PSP_ISOIS-EPILO_L2-IC": 2,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SOLO_L3_SWA-HIS-COMP-10MIN": 10,
+        "SPDF_SQTN_RFS_V1V2": 12
+      }
+    },
+    "E14": {
+      "planned": 160,
+      "ok": 160,
+      "symlinked": 0,
+      "downloaded": 17,
+      "logical_bytes": 7537189682,
+      "new_bytes": 99745613,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 13,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 1,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 7,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 7,
+        "SOLO_L3_SWA-HIS-COMP-10MIN": 7,
+        "SPDF_SQTN_RFS_V1V2": 13
+      }
+    },
+    "E15": {
+      "planned": 131,
+      "ok": 131,
+      "symlinked": 0,
+      "downloaded": 10,
+      "logical_bytes": 6646458221,
+      "new_bytes": 63791874,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 33,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 13,
+        "PSP_SWP_SPI_SF00_L3_MOM": 10,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 10,
+        "PSP_SWP_SPC_L3I": 8,
+        "PSP_SWP_SPE_SF0_L3_PAD": 10,
+        "PSP_FLD_L3_RFS_LFR_QTN": 1,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 8,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 9,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 8,
+        "SOLO_L3_SWA-HIS-COMP-10MIN": 5,
+        "SPDF_SQTN_RFS_V1V2": 11
+      }
+    },
+    "E16": {
+      "planned": 154,
+      "ok": 154,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 7459163465,
+      "new_bytes": 127238896,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 1,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 9
+      }
+    },
+    "E17": {
+      "planned": 141,
+      "ok": 141,
+      "symlinked": 0,
+      "downloaded": 12,
+      "logical_bytes": 7556161919,
+      "new_bytes": 87187221,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 34,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 8,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 8,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 2,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 12
+      }
+    },
+    "E18": {
+      "planned": 161,
+      "ok": 161,
+      "symlinked": 0,
+      "downloaded": 17,
+      "logical_bytes": 6809416565,
+      "new_bytes": 91133833,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 40,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 2,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 14
+      }
+    },
+    "E19": {
+      "planned": 159,
+      "ok": 159,
+      "symlinked": 0,
+      "downloaded": 17,
+      "logical_bytes": 6620092965,
+      "new_bytes": 99405066,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 12,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_FLD_L3_RFS_LFR_QTN": 2,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 9,
+        "SPDF_SQTN_RFS_V1V2": 14
+      }
+    },
+    "E20": {
+      "planned": 155,
+      "ok": 155,
+      "symlinked": 0,
+      "downloaded": 17,
+      "logical_bytes": 7225524821,
+      "new_bytes": 99332939,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 10,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 10,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 14
+      }
+    },
+    "E21": {
+      "planned": 142,
+      "ok": 141,
+      "symlinked": 0,
+      "downloaded": 11,
+      "logical_bytes": 7391875561,
+      "new_bytes": 148423738,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 32,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 13,
+        "PSP_SWP_SPI_SF00_L3_MOM": 13,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 13,
+        "PSP_SWP_SPC_L3I": 9,
+        "PSP_SWP_SPE_SF0_L3_PAD": 13,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 9,
+        "SPDF_SQTN_RFS_V1V2": 11
+      }
+    },
+    "E22": {
+      "planned": 153,
+      "ok": 153,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 7330048773,
+      "new_bytes": 83968767,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 11,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SOLO_L2_MAG-RTN-NORMAL": 11,
+        "SOLO_L2_SWA-PAS-GRND-MOM": 11,
+        "SOLO_L2_SWA-EAS-PAD-PSD": 10,
+        "SPDF_SQTN_RFS_V1V2": 9
+      }
+    },
+    "E23": {
+      "planned": 111,
+      "ok": 111,
+      "symlinked": 0,
+      "downloaded": 11,
+      "logical_bytes": 8060812336,
+      "new_bytes": 557292059,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 33,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 13,
+        "PSP_SWP_SPI_SF00_L3_MOM": 13,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 13,
+        "PSP_SWP_SPC_L3I": 10,
+        "PSP_SWP_SPE_SF0_L3_PAD": 13,
+        "PSP_ISOIS-EPILO_L2-IC": 4,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SPDF_SQTN_RFS_V1V2": 11
+      }
+    },
+    "E24": {
+      "planned": 122,
+      "ok": 122,
+      "symlinked": 0,
+      "downloaded": 16,
+      "logical_bytes": 7738355708,
+      "new_bytes": 81518650,
+      "datasets": {
+        "PSP_FLD_L2_MAG_RTN": 39,
+        "PSP_FLD_L2_MAG_RTN_4_SA_PER_CYC": 14,
+        "PSP_SWP_SPI_SF00_L3_MOM": 14,
+        "PSP_SWP_SPI_SF0A_L3_MOM": 14,
+        "PSP_SWP_SPC_L3I": 10,
+        "PSP_SWP_SPE_SF0_L3_PAD": 14,
+        "PSP_ISOIS-EPILO_L2-IC": 5,
+        "PSP_SWP_SPI_SF00_L2_8DX32EX8A": 1,
+        "SPDF_SQTN_RFS_V1V2": 11
+      }
+    }
+  },
+  "synoptic_maps": [
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2251,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2251.fits",
+      "file_bytes": 4334400,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2251,
+      "filename": "mrzqs211120t0004c2251_276.fits.gz",
+      "file_bytes": 242989,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2254,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2254.fits",
+      "file_bytes": 4400640,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2254,
+      "filename": "mrzqs220226t0004c2254_065.fits.gz",
+      "file_bytes": 242929,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2258,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2258.fits",
+      "file_bytes": 4464000,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2258,
+      "filename": "mrzqs220531t0014c2258_264.fits.gz",
+      "file_bytes": 243499,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2261,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2261.fits",
+      "file_bytes": 4475520,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2261,
+      "filename": "mrzqs220905t0014c2261_061.fits.gz",
+      "file_bytes": 243504,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2265,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2265.fits",
+      "file_bytes": 4512960,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2265,
+      "filename": "mrzqs221210t0004c2265_235.fits.gz",
+      "file_bytes": 244146,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2268,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2268.fits",
+      "file_bytes": 4579200,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2268,
+      "filename": "mrzqs230316t0004c2268_050.fits.gz",
+      "file_bytes": 244119,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2272,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2272.fits",
+      "file_bytes": 4564800,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2272,
+      "filename": "mrzqs230621t0004c2272_209.fits.gz",
+      "file_bytes": 244237,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2275,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2275.fits",
+      "file_bytes": 4616640,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2275,
+      "filename": "mrzqs230926t0004c2275_006.fits.gz",
+      "file_bytes": 244380,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2279,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2279.fits",
+      "file_bytes": 4593600,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2279,
+      "filename": "mrzqs231228t0004c2279_220.fits.gz",
+      "file_bytes": 244461,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2282,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2282.fits",
+      "file_bytes": 4556160,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2282,
+      "filename": "mrzqs240329t0014c2282_088.fits.gz",
+      "file_bytes": 244169,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2286,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2286.fits",
+      "file_bytes": 4662720,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2286,
+      "filename": "mrzqs240629t0014c2286_312.fits.gz",
+      "file_bytes": 243786,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2289,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2289.fits",
+      "file_bytes": 4711680,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2289,
+      "filename": "mrzqs240929t0014c2289_176.fits.gz",
+      "file_bytes": 243774,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2292,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2292.fits",
+      "file_bytes": 4654080,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2292,
+      "filename": "mrzqs241223t0004c2292_135.fits.gz",
+      "file_bytes": 243305,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2295,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2295.fits",
+      "file_bytes": 4636800,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2295,
+      "filename": "mrzqs250321t0004c2295_056.fits.gz",
+      "file_bytes": 243593,
+      "status": "ok"
+    },
+    {
+      "dataset": "HMI_SYNOPTIC",
+      "cr": 2298,
+      "filename": "hmi_synoptic_mr_polfil_720s_CR2298.fits",
+      "file_bytes": 4573440,
+      "status": "ok"
+    },
+    {
+      "dataset": "GONG_SYNOPTIC",
+      "cr": 2298,
+      "filename": "mrzqs250610t0014c2298_066.fits.gz",
+      "file_bytes": 243220,
+      "status": "ok"
+    }
+  ],
+  "failed_details": [
+    {
+      "encounter": "E21",
+      "dataset": "PSP_FLD_L2_MAG_RTN",
+      "url": "https://cdaweb.gsfc.nasa.gov/sp_phys/data/psp/fields/l2/mag_rtn/2024/psp_fld_l2_mag_rtn_2024100818_v02.cdf",
+      "filename": "psp_fld_l2_mag_rtn_2024100818_v02.cdf",
+      "expected_bytes": 4664794,
+      "new_bytes": 4664794,
+      "reuse_source": null,
+      "dest": "$CORONAL_ROOT/data/catalog/E21/PSP_FLD_L2_MAG_RTN/psp_fld_l2_mag_rtn_2024100818_v02.cdf",
+      "actual_new_bytes": 0,
+      "file_bytes": 0,
+      "status": "failed: HTTPSConnectionPool(host='cdaweb.gsfc.nasa.gov', port=443): Max retries exceeded with url: /sp_phys/data/psp/fields/l2/mag_rtn/2024/psp_fld_l2_mag_rtn_2024100818_v02.cdf (Caused by NewConnectionError(\"HTTPSConnection(host='cdaweb.gsfc.nasa.gov', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))"
+    }
+  ]
+}

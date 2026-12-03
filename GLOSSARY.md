@@ -63,3 +63,7 @@ _Avoid_: Radial Bernoulli check, wind flux balance
 **Competing-Mechanism Discriminant**:
 An observable, quantitative physical signature whose predicted value or scaling differs cleanly between **AC Heating** and **DC Heating** (or against a specified null hypothesis), allowing observational falsification.
 _Avoid_: Heating proxy, mechanism indicator
+
+**Corotation Dwell**:
+A near-perihelion orbital interval where a spacecraft's heliographic angular velocity nearly matches solar rotation, sweeping slowly across an **Open-Field Coronal Hole** so spatial **Basal Seeding** structures (such as supergranulation funnels) are resolved without rapid orbital aliasing.
+_Avoid_: Slow longitude scan, hover pass

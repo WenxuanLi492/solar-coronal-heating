@@ -1,0 +1,312 @@
+{
+  "timestamp_utc": "2026-11-27T23:36:28Z",
+  "pfss_polarity_gate_ge4of8_pass": true,
+  "e11_radial_alignment_overlap": {
+    "shared_negative_polarity_lon_ss_deg": [
+      60.66,
+      136.67
+    ],
+    "psp_aligned_10min_bins": 104,
+    "solo_aligned_10min_bins": 471,
+    "psp_aligned_utc_range": [
+      "2022-02-24T19:20:00.000",
+      "2022-02-25T12:30:00.000"
+    ],
+    "solo_aligned_utc_range": [
+      "2022-02-26T14:50:00.000",
+      "2022-03-05T00:00:00.000"
+    ]
+  },
+  "psp_e11_pfss": {
+    "tag": "W1_PSP_E11",
+    "carrington_rotation": 2254,
+    "valid_ch_polarity_members_ge70pct": 8,
+    "median_lon_ss_ensemble_std_deg": 0.219,
+    "members": [
+      {
+        "member_id": 0,
+        "source": "HMI",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 0.9958,
+        "overall_polarity_match_rate": 0.8844,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 172.89,
+        "median_footpoint_lat_deg": -2.18,
+        "median_expansion_factor": 21.17
+      },
+      {
+        "member_id": 1,
+        "source": "HMI",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 0.9945,
+        "overall_polarity_match_rate": 0.8987,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 172.92,
+        "median_footpoint_lat_deg": -2.19,
+        "median_expansion_factor": 31.52
+      },
+      {
+        "member_id": 2,
+        "source": "HMI",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 0.9945,
+        "overall_polarity_match_rate": 0.9146,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 173.22,
+        "median_footpoint_lat_deg": 1.54,
+        "median_expansion_factor": 31.74
+      },
+      {
+        "member_id": 3,
+        "source": "HMI",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 0.9945,
+        "overall_polarity_match_rate": 0.9247,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 173.34,
+        "median_footpoint_lat_deg": 3.48,
+        "median_expansion_factor": 42.21
+      },
+      {
+        "member_id": 4,
+        "source": "GONG",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 0.6835,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 169.51,
+        "median_footpoint_lat_deg": 18.7,
+        "median_expansion_factor": 91.06
+      },
+      {
+        "member_id": 5,
+        "source": "GONG",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 0.9986,
+        "overall_polarity_match_rate": 0.683,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 169.51,
+        "median_footpoint_lat_deg": 20.56,
+        "median_expansion_factor": 117.16
+      },
+      {
+        "member_id": 6,
+        "source": "GONG",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 0.9778,
+        "overall_polarity_match_rate": 0.6701,
+        "dominant_ch_polarity_match_rate": 0.9913,
+        "median_footpoint_lon_deg": 168.92,
+        "median_footpoint_lat_deg": 23.14,
+        "median_expansion_factor": 123.96
+      },
+      {
+        "member_id": 7,
+        "source": "GONG",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 0.9376,
+        "overall_polarity_match_rate": 0.6462,
+        "dominant_ch_polarity_match_rate": 0.9767,
+        "median_footpoint_lon_deg": 160.69,
+        "median_footpoint_lat_deg": 21.1,
+        "median_expansion_factor": 121.99
+      }
+    ],
+    "ensemble_file": "$CORONAL_ROOT/runs/pilot_audit/pfss_ensemble_W1_PSP_E11.npz"
+  },
+  "solo_e11_pfss": {
+    "tag": "W1_SOLO_E11",
+    "carrington_rotation": 2254,
+    "valid_ch_polarity_members_ge70pct": 8,
+    "median_lon_ss_ensemble_std_deg": 0.119,
+    "members": [
+      {
+        "member_id": 0,
+        "source": "HMI",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 0.997,
+        "overall_polarity_match_rate": 0.7306,
+        "dominant_ch_polarity_match_rate": 0.9451,
+        "median_footpoint_lon_deg": 111.45,
+        "median_footpoint_lat_deg": 17.49,
+        "median_expansion_factor": 47.99
+      },
+      {
+        "member_id": 1,
+        "source": "HMI",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 0.997,
+        "overall_polarity_match_rate": 0.7336,
+        "dominant_ch_polarity_match_rate": 0.9255,
+        "median_footpoint_lon_deg": 113.4,
+        "median_footpoint_lat_deg": 19.41,
+        "median_expansion_factor": 144.72
+      },
+      {
+        "member_id": 2,
+        "source": "HMI",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 0.9742,
+        "overall_polarity_match_rate": 0.7823,
+        "dominant_ch_polarity_match_rate": 0.9155,
+        "median_footpoint_lon_deg": 117.9,
+        "median_footpoint_lat_deg": 20.43,
+        "median_expansion_factor": 175.16
+      },
+      {
+        "member_id": 3,
+        "source": "HMI",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 0.9752,
+        "overall_polarity_match_rate": 0.8018,
+        "dominant_ch_polarity_match_rate": 0.8964,
+        "median_footpoint_lon_deg": 121.1,
+        "median_footpoint_lat_deg": 21.12,
+        "median_expansion_factor": 231.83
+      },
+      {
+        "member_id": 4,
+        "source": "GONG",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 0.5055,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 121.23,
+        "median_footpoint_lat_deg": -14.37,
+        "median_expansion_factor": 45.62
+      },
+      {
+        "member_id": 5,
+        "source": "GONG",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 0.5055,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 121.23,
+        "median_footpoint_lat_deg": -14.48,
+        "median_expansion_factor": 55.03
+      },
+      {
+        "member_id": 6,
+        "source": "GONG",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 0.5055,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 118.48,
+        "median_footpoint_lat_deg": -13.86,
+        "median_expansion_factor": 57.78
+      },
+      {
+        "member_id": 7,
+        "source": "GONG",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 0.5055,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 116.77,
+        "median_footpoint_lat_deg": -11.92,
+        "median_expansion_factor": 57.0
+      }
+    ],
+    "ensemble_file": "$CORONAL_ROOT/runs/pilot_audit/pfss_ensemble_W1_SOLO_E11.npz"
+  },
+  "psp_e10_pfss": {
+    "tag": "W2_PSP_E10",
+    "carrington_rotation": 2251,
+    "valid_ch_polarity_members_ge70pct": 5,
+    "median_lon_ss_ensemble_std_deg": 0.177,
+    "members": [
+      {
+        "member_id": 0,
+        "source": "HMI",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 0.9965,
+        "overall_polarity_match_rate": 0.7311,
+        "dominant_ch_polarity_match_rate": 0.7311,
+        "median_footpoint_lon_deg": 80.86,
+        "median_footpoint_lat_deg": -17.85,
+        "median_expansion_factor": 53.97
+      },
+      {
+        "member_id": 1,
+        "source": "HMI",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 0.9977,
+        "overall_polarity_match_rate": 0.7187,
+        "dominant_ch_polarity_match_rate": 0.7187,
+        "median_footpoint_lon_deg": 75.73,
+        "median_footpoint_lat_deg": -20.26,
+        "median_expansion_factor": 73.45
+      },
+      {
+        "member_id": 2,
+        "source": "HMI",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 0.9965,
+        "overall_polarity_match_rate": 0.6931,
+        "dominant_ch_polarity_match_rate": 0.6931,
+        "median_footpoint_lon_deg": 27.43,
+        "median_footpoint_lat_deg": -22.76,
+        "median_expansion_factor": 119.39
+      },
+      {
+        "member_id": 3,
+        "source": "HMI",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 0.9954,
+        "overall_polarity_match_rate": 0.6897,
+        "dominant_ch_polarity_match_rate": 0.6897,
+        "median_footpoint_lon_deg": 26.58,
+        "median_footpoint_lat_deg": -26.32,
+        "median_expansion_factor": 100.15
+      },
+      {
+        "member_id": 4,
+        "source": "GONG",
+        "rss_rsun": 1.8,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 1.0,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 129.59,
+        "median_footpoint_lat_deg": -12.9,
+        "median_expansion_factor": 24.33
+      },
+      {
+        "member_id": 5,
+        "source": "GONG",
+        "rss_rsun": 2.0,
+        "open_field_trace_fraction": 1.0,
+        "overall_polarity_match_rate": 1.0,
+        "dominant_ch_polarity_match_rate": 1.0,
+        "median_footpoint_lon_deg": 130.16,
+        "median_footpoint_lat_deg": -13.58,
+        "median_expansion_factor": 31.69
+      },
+      {
+        "member_id": 6,
+        "source": "GONG",
+        "rss_rsun": 2.5,
+        "open_field_trace_fraction": 0.9838,
+        "overall_polarity_match_rate": 0.8755,
+        "dominant_ch_polarity_match_rate": 0.8755,
+        "median_footpoint_lon_deg": 63.85,
+        "median_footpoint_lat_deg": -17.43,
+        "median_expansion_factor": 48.59
+      },
+      {
+        "member_id": 7,
+        "source": "GONG",
+        "rss_rsun": 3.0,
+        "open_field_trace_fraction": 0.9422,
+        "overall_polarity_match_rate": 0.6904,
+        "dominant_ch_polarity_match_rate": 0.6904,
+        "median_footpoint_lon_deg": 124.15,
+        "median_footpoint_lat_deg": -24.82,
+        "median_expansion_factor": 162.48
+      }
+    ],
+    "ensemble_file": "$CORONAL_ROOT/runs/pilot_audit/pfss_ensemble_W2_PSP_E10.npz"
+  },
+  "overview_figure_scc": "$CORONAL_ROOT/runs/pilot_audit/gate_g2_calibration_overview.png"
+}

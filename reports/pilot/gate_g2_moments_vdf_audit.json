@@ -1,0 +1,92 @@
+{
+  "timestamp_utc": "2026-11-27T23:32:41Z",
+  "gate_g2_density_pass": true,
+  "gate_g2_vdf_pass": true,
+  "max_overlap_median_rel_density_error": 0.1079,
+  "min_48h_vdf_convergence_rate": 0.9373,
+  "psp_e11_backbone": {
+    "window": "W1_PSP_E11",
+    "total_minutes": 7200,
+    "valid_backbone_fraction": 0.9571,
+    "tier_counts": {
+      "tier1_QTN": 1944,
+      "tier2_SPC_cal": 669,
+      "tier3_SPI_unclipped_cal": 4278,
+      "masked": 309
+    },
+    "spi_unclipped_native_fraction": 0.6173,
+    "tps_wall_deg": 180.0,
+    "scale_spi_to_qtn": 0.8125,
+    "scale_spc_to_qtn": 0.306,
+    "overlap_minutes_spi_qtn": 1090,
+    "overlap_minutes_spc_qtn": 484,
+    "overlap_minutes_all3": 116,
+    "median_rel_err_spi_vs_qtn": 0.0655,
+    "median_rel_err_spc_vs_qtn": 0.0803,
+    "median_rel_err_spc_vs_spi": 0.3509,
+    "backbone_file": "$CORONAL_ROOT/runs/pilot_audit/backbone_W1_PSP_E11.npz"
+  },
+  "psp_e10_backbone": {
+    "window": "W2_PSP_E10",
+    "total_minutes": 8640,
+    "valid_backbone_fraction": 0.9985,
+    "tier_counts": {
+      "tier1_QTN": 8553,
+      "tier2_SPC_cal": 0,
+      "tier3_SPI_unclipped_cal": 74,
+      "masked": 13
+    },
+    "spi_unclipped_native_fraction": 0.4953,
+    "tps_wall_deg": 180.0,
+    "scale_spi_to_qtn": 0.8559,
+    "scale_spc_to_qtn": 1.0,
+    "overlap_minutes_spi_qtn": 5443,
+    "overlap_minutes_spc_qtn": 0,
+    "overlap_minutes_all3": 0,
+    "median_rel_err_spi_vs_qtn": 0.1079,
+    "median_rel_err_spc_vs_qtn": null,
+    "median_rel_err_spc_vs_spi": null,
+    "backbone_file": "$CORONAL_ROOT/runs/pilot_audit/backbone_W2_PSP_E10.npz"
+  },
+  "solo_e11_backbone": {
+    "window": "W1_SOLO_E11",
+    "total_minutes": 10080,
+    "valid_pas_fraction": 0.9057,
+    "valid_mag_fraction": 0.9999,
+    "valid_his_10min_records": 928,
+    "his_o7_o6_median": 0.0613,
+    "backbone_file": "$CORONAL_ROOT/runs/pilot_audit/backbone_W1_SOLO_E11.npz"
+  },
+  "vdf_48h_e11": {
+    "label": "W1_PSP_E11_48H",
+    "total_unclipped_vdfs_fitted": 5202,
+    "converged_lt20pct_resid_count": 5065,
+    "convergence_rate": 0.9737,
+    "median_core_flux_residual": 0.1477,
+    "median_aniso_core": 4.0494,
+    "median_aniso_l3_single_fluid": 1.7222,
+    "median_core_to_l3_aniso_inflation_factor": 2.1749,
+    "median_beam_density_fraction_nb_nc": 0.4314,
+    "empirical_l3_to_core_linear_fit": {
+      "slope": 1.5106,
+      "intercept": 1.2672
+    },
+    "vdf_output_file": "$CORONAL_ROOT/runs/pilot_audit/vdf_core_beam_W1_PSP_E11_48H.npz"
+  },
+  "vdf_48h_e10": {
+    "label": "W2_PSP_E10_48H",
+    "total_unclipped_vdfs_fitted": 2281,
+    "converged_lt20pct_resid_count": 2138,
+    "convergence_rate": 0.9373,
+    "median_core_flux_residual": 0.1494,
+    "median_aniso_core": 3.6758,
+    "median_aniso_l3_single_fluid": 1.727,
+    "median_core_to_l3_aniso_inflation_factor": 2.141,
+    "median_beam_density_fraction_nb_nc": 0.4336,
+    "empirical_l3_to_core_linear_fit": {
+      "slope": 1.7028,
+      "intercept": 0.762
+    },
+    "vdf_output_file": "$CORONAL_ROOT/runs/pilot_audit/vdf_core_beam_W2_PSP_E10_48H.npz"
+  }
+}
